@@ -1,0 +1,13 @@
+C:/Users/duygu.beyazgul/STM32CubeIDE/workspace_1.16.0/Stm32f4/CMSIS/Include/core_cm4.h:1684:22:__NVIC_EnableIRQ	16	static,ignoring_inline_asm
+C:/Users/duygu.beyazgul/STM32CubeIDE/workspace_1.16.0/Stm32f4/CMSIS/Include/core_cm4.h:1814:22:__NVIC_SetPriority	16	static
+../Src/main.c:48:5:main	8	static
+../Src/main.c:66:6:ClockConfig	24	static
+../Src/main.c:116:6:GpioInit	4	static
+../Src/main.c:227:6:UartInit	8	static
+../Src/main.c:252:6:SystickInit	16	static
+../Src/main.c:263:6:DelayMs	24	static,ignoring_inline_asm
+../Src/main.c:271:6:SysTick_Handler	4	static
+../Src/main.c:276:6:USART2_IRQHandler	4	static
+../Src/main.c:287:6:SendData	16	static
+../Src/main.c:293:6:Usart2SendByte	16	static
+../Src/main.c:299:6:Usart2SendBuffer	24	static
